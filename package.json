@@ -1,0 +1,46 @@
+{
+  "name": "ai-env-checkup",
+  "displayName": "AI 编程环境体检",
+  "description": "一键检查 AI 编程环境：Node、Python、Git、Claude Code、API Key、网络连通性；缺什么教你怎么补；界面不是中文可一键变中文。",
+  "version": "1.0.0",
+  "publisher": "xiaomao-lolita",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haitaibaobaobao-sketch/ai-env-checkup"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "环境",
+    "体检",
+    "claude code",
+    "deepseek",
+    "中文"
+  ],
+  "activationEvents": [
+    "onCommand:aiEnvCheckup.run",
+    "onCommand:aiEnvCheckup.chinese"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiEnvCheckup.run",
+        "title": "开始体检",
+        "category": "AI 编程环境体检"
+      },
+      {
+        "command": "aiEnvCheckup.chinese",
+        "title": "一键把界面变中文",
+        "category": "AI 编程环境体检"
+      }
+    ]
+  }
+}
